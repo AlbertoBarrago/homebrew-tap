@@ -5,13 +5,13 @@
 class Serval < Formula
   desc "Local-first CLI that estimates the blast radius of a code change"
   homepage "https://github.com/AlbertoBarrago/serval"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/AlbertoBarrago/serval/releases/download/v0.2.1/serval_0.2.1_darwin_amd64.tar.gz"
-      sha256 "fe38b76840ab126a97cb8e881dc093317539a150ca04e5dd12ce0d13994904f1"
+      url "https://github.com/AlbertoBarrago/serval/releases/download/v0.2.2/serval_0.2.2_darwin_amd64.tar.gz"
+      sha256 "2a13c907ed4a832dd5e534b4b6e5a788b8a55ec32acb012531ff8acb4bf07006"
 
       define_method(:install) do
         bin.install "serval"
@@ -19,8 +19,8 @@ class Serval < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/AlbertoBarrago/serval/releases/download/v0.2.1/serval_0.2.1_darwin_arm64.tar.gz"
-      sha256 "d6a0172660e465cb89bd008adb09f866e665fd3cef730fc12e4893bf396efc9b"
+      url "https://github.com/AlbertoBarrago/serval/releases/download/v0.2.2/serval_0.2.2_darwin_arm64.tar.gz"
+      sha256 "58e0a1ab418da300b428c6363b466227ff40ad2069375b4ef7c0314eb1200e9a"
 
       define_method(:install) do
         bin.install "serval"
@@ -31,16 +31,16 @@ class Serval < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AlbertoBarrago/serval/releases/download/v0.2.1/serval_0.2.1_linux_amd64.tar.gz"
-      sha256 "ae9b0a940dc8ff16832b041a85fbae363cddbb54be706cd24de8348118d59b67"
+      url "https://github.com/AlbertoBarrago/serval/releases/download/v0.2.2/serval_0.2.2_linux_amd64.tar.gz"
+      sha256 "e28a132b3ebea35a9ed20e7351b2c7e01fe0642f992198bc4f391adc7314c9de"
       define_method(:install) do
         bin.install "serval"
         man1.install Dir["*.1"]
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/AlbertoBarrago/serval/releases/download/v0.2.1/serval_0.2.1_linux_arm64.tar.gz"
-      sha256 "154596406bea83a83cd37ae0224a159cdfd0448e0674d69d7c5ad052161317bf"
+      url "https://github.com/AlbertoBarrago/serval/releases/download/v0.2.2/serval_0.2.2_linux_arm64.tar.gz"
+      sha256 "6fcf71481a70aed7538c318daaf27141a2b1833ca802d6e6ee750b061a0b9557"
       define_method(:install) do
         bin.install "serval"
         man1.install Dir["*.1"]
