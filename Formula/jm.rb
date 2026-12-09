@@ -2,7 +2,7 @@ class Jm < Formula
   desc "Switch between JDKs registered with macOS"
   homepage "https://github.com/AlbertoBarrago/JM"
   url "https://github.com/AlbertoBarrago/JM/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "d533986e7a112c08028a496daf445868853a24e3cbf8c59d257ac7ab507e1342"
+  sha256 "b1b3b8730d22f12851ae32dca8b62d69b489c6ab960dcb45a85269c5397a904a"
   license "MIT"
 
   depends_on :macos
